@@ -1,0 +1,168 @@
+.body {
+    display: flex;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial,
+        sans-serif;
+
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial,
+        sans-serif;
+}
+
+.cabecera {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    background-color: #00439c;
+}
+
+.lista {
+    display: flex;
+    align-items: center;
+
+    list-style-type: none;
+
+}
+
+.elemento {
+    margin: 5px;
+    color: white;
+}
+
+.iniciosesion {
+    margin-left: 60%;
+    display: flex;
+    align-items: right;
+    justify-content: right;
+    padding: 5px 3px;
+}
+
+.sesion {
+    
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    border-style: solid;
+    border-color:#4a7fd3;
+    border-width: 2px;
+    background-color: #4a7fd3;
+    border-radius: 30%;
+    
+}
+
+
+.Tsesion {
+    display: flex;
+    align-items: center ;
+    justify-content: right;
+    color: white;
+}
+.banner{
+    background-image:url(banner_principal.jpeg);
+    max-width: 100%;
+    height: 890px;
+
+}
+
+.Assasins{
+    display: flex;
+    justify-content: flex-start;
+    color: white;
+}
+.Tassasins1{
+    margin-top: 20px;
+    margin-bottom: 0px;
+    font-size: 15px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+.Tassasins2{
+    margin: 0PX;
+    display: flex;
+    justify-content: flex-start;
+    color: white;
+    font-size: 25px;
+    color: white;
+    font-size: 60px;
+}
+
+.Tresynced{
+    justify-content: flex-start;
+    font-size: 10px;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    font-size: 35px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+.Tparrafo{
+    
+    color: white;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 20px;
+}
+.textbanner{
+    color: white;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.Ttextbanner{
+    margin: 0px;
+    color: white;
+    font-size: 28px;
+}
+
+.MasInformacion{
+    justify-content:center;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 30%;
+    border-style: solid;
+    border-width: 0px;
+    border: white;
+    margin-right: 90%;
+    padding: 10px;
+    
+}
+.Informacion{
+    display: flex;
+    align-items: center;
+    justify-content:center;
+}
+.info{
+    color:#00439c;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    font-weight: bold;
+    font-size: 30px;
+}
+.imagenes{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.img{
+    width: 1800x;
+    height: 100px;
+    margin: 10px;
+}
+
